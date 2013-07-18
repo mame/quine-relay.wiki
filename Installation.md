@@ -23,4 +23,14 @@ Three programs: [`jasmin`](http://sourceforge.net/projects/jasmin/files/jasmin/)
 
 ### OS X Mountain Lion with Homebrew
 
-See https://github.com/sxua/quine-relay
+* https://github.com/sxua/quine-relay
+
+### Amazon Machine Image (AMI)
+
+* http://vedantmisra.com/2013/07/yusuke-endohs-amazing-quine-relay/
+* http://thecloudmarket.com/image/ami-744b351d--quine-relay
+
+### Vagrant
+
+* https://github.com/rabidgremlin/vagrant-quine-relay
+* https://github.com/chiastolite/vagrant-quine-relay
