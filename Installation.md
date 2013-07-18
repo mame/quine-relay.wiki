@@ -1,4 +1,4 @@
-# Arch Linux
+### Arch Linux
 You can install all but three languages from Arch Linux's repositories and AUR.
 Note: `yaourt` has `--noconfirm` option.
 
@@ -20,3 +20,7 @@ Three programs: [`jasmin`](http://sourceforge.net/projects/jasmin/files/jasmin/)
     # unzip jasmin.zip
     # cp jasmin-2.4/jasmin.jar $cwd/
     # dpkg -i --force-depends pike.deb ucblogo.deb
+
+### OS X Mountain Lion with Homebrew
+
+See https://github.com/sxua/quine-relay
