@@ -1,3 +1,3 @@
 Welcome to the quine-relay wiki!
-### [Installation](Installation)
+### [[Installation]]
 Detailed instructions for Arch Linux.
