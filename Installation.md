@@ -1,3 +1,5 @@
+Feel free to add your experience!
+
 ### Arch Linux
 You can install all but three languages from Arch Linux's repositories and AUR.
 Note: `yaourt` has `--noconfirm` option.
