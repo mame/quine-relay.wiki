@@ -32,5 +32,37 @@ Three programs: [`jasmin`](http://sourceforge.net/projects/jasmin/files/jasmin/)
 
 ### Vagrant
 
+1. Make sure [Vagrant](http://www.vagrantup.com/) and [VirualBox](https://www.virtualbox.org/) are installed.
+1. Checkout the project.
+1. In its root folder create a `Vagrantfile` with these contents:
+```ruby
+require_relative 'src/code-gen.rb'
+
+Vagrant.configure("2") do |config|
+
+  config.vm.box = "raring32"
+  config.vm.box_url = "http://cloud-images.ubuntu.com/vagrant/raring/current/raring-server-cloudimg-i386-vagrant-disk1.box"
+
+  config.vm.provision :shell, :inline => "
+    echo 'golang-go golang-go/dashboard boolean true' > preseed.conf
+    sudo debconf-set-selections preseed.conf
+  "
+
+  apts = CodeGen::List.reverse.flat_map {|c| c.steps.map {|step| step.apt } }
+  config.vm.provision :shell, :inline => "sudo apt-get install -y #{ (apts + ["tcc"]).compact.uniq.sort.join " " }"
+
+end
+```
+1. Run `vagrant up` and the Ubuntu machine will be automatically built for you (~ 1GB download).
+1. Follow the instructions to build the project
+1. Enjoy!
+
+##### Troubleshooting
+
+Long "Waiting for VM to boot"?  
+ -> forcefully power off the VM in the VirtualBox GUI and run "vagrant up" again.
+
+#### Alternatives
+
 * https://github.com/rabidgremlin/vagrant-quine-relay
 * https://github.com/chiastolite/vagrant-quine-relay
