@@ -2,7 +2,7 @@ Feel free to add your experience!
 
 ### Arch Linux
 
-Install the needed packages with your favorite AUR helper (yaourt is just an example). Don't use `--noconfirm` if you prefer not to. All packages up to and including *gauche* are in the official repositories, while the rest are unofficial user-submitted packages:
+Install the needed packages with your favorite AUR helper (yaourt is just an example). Don't use `--noconfirm` unless you prefer it. All packages up to and including *gauche* are in the official repositories, while the rest are unofficial user-submitted packages:
 
     # yaourt -S --needed --noconfirm bash boo clisp clojure fpc gawk gcc gcc-fortran ghc \
       go gprolog groovy llvm make mono nodejs ocaml octave parrot perl php python r ruby \
