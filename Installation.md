@@ -6,7 +6,7 @@ Install the needed packages with your favorite AUR helper (yaourt is just an exa
 
     # yaourt -S --needed --noconfirm bash boo clisp clojure fpc gawk gcc gcc-fortran ghc \
       go gprolog groovy llvm make mono nodejs ocaml octave parrot perl php python r ruby \
-      scala tcl algol68g gauche c-intercal coffee-script f2c gforth icon iverilog open-cobol \
+      scala tcc tcl algol68g gauche c-intercal coffee-script f2c gforth icon iverilog open-cobol \
       pike regina-rexx-das swi-prolog ucblogo vala
 
 ### OS X Mountain Lion with Homebrew
