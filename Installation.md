@@ -4,9 +4,9 @@ Feel free to add your experience!
 
 Install the needed packages with your favorite AUR helper (yaourt is just an example). Don't use `--noconfirm` unless you prefer it. All packages up to and including *gauche* are in the official repositories, while the rest are unofficial user-submitted packages:
 
-    # yaourt -S --needed --noconfirm bash boo clisp clojure fpc gawk gcc gcc-fortran ghc \
+    # yaourt -S --needed --noconfirm bash boo chicken clisp clojure fpc gawk gcc gcc-fortran ghc \
       go gprolog groovy llvm make mono nodejs ocaml octave parrot perl php python r ruby \
-      scala tcc tcl algol68g gauche c-intercal coffee-script f2c gforth icon iverilog open-cobol \
+      scala tcc tcl algol68g c-intercal coffee-script f2c gforth icon iverilog open-cobol \
       pike regina-rexx-das swi-prolog ucblogo vala
 
 If there should be problems with installing one of the packages, report a bug at https://bugs.archlinux.org/ for the official packages, or leave a comment for the relevant package at https://aur.archlinux.org/.
