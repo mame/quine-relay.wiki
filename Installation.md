@@ -9,6 +9,11 @@ Install the needed packages with your favorite AUR helper (yaourt is just an exa
       scala tcc tcl algol68g c-intercal coffee-script f2c gforth icon iverilog open-cobol \
       pike regina-rexx-das swi-prolog ucblogo vala
 
+Logo and pike currently has some problems, but they can be resolved by:
+
+* Building pike manually by downloading and extracting the [source tarball](https://aur.archlinux.org/packages/pi/pike/pike.tar.gz), running makepkg and installing with pacman -U
+* Using this script as /usr/bin/logo: http://ix.io/74s
+
 If there should be problems with installing one of the packages, report a bug at https://bugs.archlinux.org/ for the official packages, or leave a comment for the relevant package at https://aur.archlinux.org/.
 
 ### OS X Mountain Lion with Homebrew
