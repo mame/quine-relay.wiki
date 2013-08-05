@@ -2,12 +2,9 @@ Feel free to add your experience!
 
 ### Arch Linux
 
-Install the needed packages with your favorite AUR helper (yaourt is just an example). Don't use `--noconfirm` unless you prefer it. All packages up to *c-intercal* are in the official repositories, while the rest are unofficial user-submitted packages (in [AUR](https://aur.archlinux.org)):
+Just install [quine-relay-git](https://aur.archlinux.org/packages/quine-relay-git/) from AUR.
 
-    $ yaourt -S --needed --noconfirm algol68g bash boo chicken clisp clojure fpc gawk gcc gcc-fortran ghc \
-      go gprolog groovy llvm make mono nodejs ocaml octave parrot perl php python r ruby scala tcc tcl \
-      ucblogo vala \
-      c-intercal coffee-script f2c gforth icon iverilog open-cobol pike regina-rexx-das swi-prolog
+Then run `quine-relay` to start compiling the files in ~/.quine-relay.
 
 If there should be problems with installing one of the packages, report a bug at https://bugs.archlinux.org/ for the official packages, or leave a comment for the relevant package at https://aur.archlinux.org/.
 
