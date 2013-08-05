@@ -9,8 +9,6 @@ Install the needed packages with your favorite AUR helper (yaourt is just an exa
       c-intercal coffee-script f2c gforth icon iverilog open-cobol pike regina-rexx-das swi-prolog ucblogo \
       vala
 
-Logo currently has some problems, but it works if [this script](http://ix.io/74s) is placed at `/usr/bin/logo`.
-
 If there should be problems with installing one of the packages, report a bug at https://bugs.archlinux.org/ for the official packages, or leave a comment for the relevant package at https://aur.archlinux.org/.
 
 ### OS X Mountain Lion with Homebrew
