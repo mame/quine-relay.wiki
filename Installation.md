@@ -5,9 +5,8 @@ Feel free to add your experience!
 Install the needed packages with your favorite AUR helper (yaourt is just an example). Don't use `--noconfirm` unless you prefer it. All packages up to *c-intercal* are in the official repositories, while the rest are unofficial user-submitted packages (in [AUR](https://aur.archlinux.org)):
 
     $ yaourt -S --needed --noconfirm algol68g bash boo chicken clisp clojure fpc gawk gcc gcc-fortran ghc \
-      go gprolog groovy llvm make mono nodejs ocaml octave parrot perl php python r ruby scala tcc tcl \
-      c-intercal coffee-script f2c gforth icon iverilog open-cobol pike regina-rexx-das swi-prolog ucblogo \
-      vala
+      go gprolog groovy llvm make mono nodejs ocaml octave parrot perl php python r ruby scala tcc tcl ucblogo \
+      c-intercal coffee-script f2c gforth icon iverilog open-cobol pike regina-rexx-das swi-prolog vala
 
 If there should be problems with installing one of the packages, report a bug at https://bugs.archlinux.org/ for the official packages, or leave a comment for the relevant package at https://aur.archlinux.org/.
 
