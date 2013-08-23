@@ -1,10 +1,10 @@
 Feel free to add your experience!
 
-### Arch Linux
+### Additional information about quine-relay on Arch Linux
 
-Just install [quine-relay-git](https://aur.archlinux.org/packages/quine-relay-git/) from AUR.
+* Just install [quine-relay-git](https://aur.archlinux.org/packages/quine-relay-git/) from AUR.
 
-Then run `quine-relay` to start compiling the files in ~/.quine-relay.
+* Run `quine-relay` to start compiling the files in ~/.quine-relay.
 
 If there should be problems with installing one of the packages, report a bug at https://bugs.archlinux.org/ for the official packages, or leave a comment for the relevant package at https://aur.archlinux.org/.
 
