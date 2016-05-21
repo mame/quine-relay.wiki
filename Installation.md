@@ -19,7 +19,7 @@ If there should be problems with installing one of the packages, report a bug at
 
 ### Vagrant
 
-1. Make sure [Vagrant](http://www.vagrantup.com/) and [VirualBox](https://www.virtualbox.org/) are installed.
+1. Make sure [Vagrant](http://www.vagrantup.com/) and [VirtualBox](https://www.virtualbox.org/) are installed.
 1. Checkout the project.
 1. In its root folder create a `Vagrantfile` with these contents:
 ```ruby
