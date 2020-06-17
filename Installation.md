@@ -1,3 +1,5 @@
+*NOTE: The contents of this page are obsolete.*
+
 Feel free to add your experience!
 
 ### Additional information about quine-relay on Arch Linux
