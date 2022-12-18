@@ -60,8 +60,8 @@ Long "Waiting for VM to boot"?
 
 A Google Cloud VM with these settings was able to work:
 
-e2-standard-16
-100 gb disk
-Ubuntu 22.10
+* e2-standard-16
+* 100 gb disk
+* Ubuntu 22.10
 
 You could probably get by with 20 gb disk. You could probably get by with a smaller e2 machine. I ran `sudo apt update` and then ran through the `1. Install all interpreters/compilers.` steps in the README, then `make`, and it worked!
