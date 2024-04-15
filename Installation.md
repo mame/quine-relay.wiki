@@ -2,14 +2,6 @@
 
 Feel free to add your experience!
 
-### Additional information about quine-relay on Arch Linux
-
-* Just install [quine-relay](https://aur.archlinux.org/packages/quine-relay/) from the AUR. (Check the comments, I'm sure it's fixable somewhere down in there.)
-
-* Run `quine-relay` to start compiling the files in ~/.quine-relay.
-
-If there should be problems with installing one of the packages, report a bug at https://bugs.archlinux.org/ for the official packages, or leave a comment for the relevant package at https://aur.archlinux.org/.
-
 ### OS X Mountain Lion with Homebrew
 
 * https://github.com/sxua/quine-relay
