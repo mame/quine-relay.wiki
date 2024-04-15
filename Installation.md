@@ -2,10 +2,6 @@
 
 Feel free to add your experience!
 
-### OS X Mountain Lion with Homebrew
-
-* https://github.com/sxua/quine-relay
-
 ### Amazon Machine Image (AMI)
 
 * http://vedantmisra.com/2013/07/yusuke-endohs-amazing-quine-relay/
