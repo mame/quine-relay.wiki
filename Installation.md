@@ -2,11 +2,6 @@
 
 Feel free to add your experience!
 
-### Amazon Machine Image (AMI)
-
-* http://vedantmisra.com/2013/07/yusuke-endohs-amazing-quine-relay/
-* http://thecloudmarket.com/image/ami-744b351d--quine-relay
-
 ### Vagrant
 
 1. Make sure [Vagrant](http://www.vagrantup.com/) and [VirtualBox](https://www.virtualbox.org/) are installed.
